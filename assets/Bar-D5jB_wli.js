@@ -1,0 +1,1 @@
+import{j as s}from"./index-CrJoAc9o.js";function o({value:e,max:a,over:i}){const r=a>0?Math.min(100,e/a*100):0;return s.jsx("div",{className:"hbar",role:"progressbar","aria-valuenow":Math.round(r),"aria-valuemin":0,"aria-valuemax":100,children:s.jsx("div",{className:"hfill"+(i?" over":""),style:{width:r+"%"}})})}export{o as B};
